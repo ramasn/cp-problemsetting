@@ -80,6 +80,8 @@ Among N contestants with only M leaked scores, determine how many distinct count
 *\*Problem authored by **Daniel Anantadhirya Adyawisesa Linan**; solution by **Rama Sulaiman Nurcahyo**.*
 
 ### FindIT! 2025
+[Preliminary - TLX](https://tlx.toki.id/problems/find-it-2025-cp-penyisihan)  
+[Final - TLX](https://tlx.toki.id/problems/find-it-2025-cp-final)
 
 | Round | Problem | Primary Topics & Key Technique | Complexity | Limits | Files |
 | --- | --- | --- | --- | --- | --- |
@@ -90,6 +92,8 @@ Among N contestants with only M leaked scores, determine how many distinct count
 | Final | **Finding Lamp States** ⭐ | Probability, Linearity of expectation, Variance | O(K) | 1 s / 128 MB | [Problem](FIND%20IT%202025/Final/Problem/Finding_Lamp_States.pdf) · [Editorial](FIND%20IT%202025/Final/Solution/Finding_Lamp_States_%28Editorial%29.pdf) |
 
 ### FindIT! 2024
+[Preliminary - TLX](https://tlx.toki.id/problems/find-it-2024-cp-penyisihan)  
+[Final - TLX](https://tlx.toki.id/problems/find-it-2024-cp-final)
 
 | Round | Problem | Primary Topics & Key Technique | Complexity | Limits | Files |
 | --- | --- | --- | --- | --- | --- |
